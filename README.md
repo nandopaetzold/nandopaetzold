@@ -1,53 +1,62 @@
 
 <div align="center">
 
-# Fernando Paetzold
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0369A1,100:38BDF8&height=220&section=header&text=Fernando%20Paetzold&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20Software%20Engineering&descAlignY=55&descSize=16" alt="Fernando Paetzold" />
 
-### Full Stack Developer • Software Architecture • Tech Entrepreneur
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=Building+Scalable+Digital+Solutions;PHP+%7C+Laravel+%7C+Node.js;Software+Architecture+%26+DevOps;Artificial+Intelligence+%26+Automation;Turning+Ideas+into+Technology" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=800&lines=Full+Stack+Developer;Software+Architecture+%26+Engineering;PHP+%7C+Laravel+%7C+Node.js;Artificial+Intelligence+%26+Automation;SaaS+%7C+DevOps+%7C+IoT;Turning+Ideas+into+Technology" alt="Professional Skills" />
 
 <br>
 
-![Experience](https://img.shields.io/badge/Experiência-6%2B%20anos-0284C7?style=for-the-badge)
-![Location](https://img.shields.io/badge/Brasil-Paraná-0F172A?style=for-the-badge)
-![Focus](https://img.shields.io/badge/Focus-Software%20Engineering-0284C7?style=for-the-badge)
+[![Website](https://img.shields.io/badge/Paet_Services-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://paetservices.com/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nandopaetzold)
+![Experience](https://img.shields.io/badge/Experience-6%2B_Years-0369A1?style=for-the-badge)
+![Location](https://img.shields.io/badge/Location-Brazil-009739?style=for-the-badge)
+
+![Profile Views](https://komarev.com/ghpvc/?username=nandopaetzold&color=0284c7&style=flat-square&label=PROFILE+VIEWS)
 
 </div>
 
 ---
 
-## 👨‍💻 Sobre mim
+## 👨‍💻 About Me
 
 Sou **Desenvolvedor Full Stack, Tecnólogo em Sistemas e empreendedor de tecnologia**, com mais de 6 anos de experiência profissional no desenvolvimento de soluções digitais para os setores público e privado.
 
-Atuo na construção de aplicações robustas, escaláveis e orientadas a resultados, participando de todo o ciclo de desenvolvimento de software, desde a concepção e arquitetura até a implantação, monitoramento e evolução do produto.
+Minha atuação envolve arquitetura de software, desenvolvimento de aplicações escaláveis, infraestrutura, automação de processos e integração de inteligência artificial.
 
-Sou fundador da **Paet Services**, empresa voltada ao desenvolvimento de sistemas personalizados, plataformas SaaS, integrações, automações e soluções baseadas em inteligência artificial.
+Sou fundador da **Paet Services**, empresa especializada na criação de sistemas personalizados, plataformas SaaS, produtos digitais e soluções tecnológicas para empresas e instituições.
 
-Minha missão é transformar problemas complexos em soluções tecnológicas eficientes, seguras e sustentáveis.
+Acredito que tecnologia deve ir além do código: deve resolver problemas reais, otimizar operações e gerar valor para as pessoas e organizações.
 
 ```yaml
 developer:
   name: Fernando Paetzold
-  location: Paraná, Brasil
+  location: Paraná, Brazil
+  education: Technology in Systems
   experience: 6+ years
   company: Paet Services
 
-  focus:
-    - Software Architecture
+  specialization:
     - Full Stack Development
+    - Software Architecture
     - SaaS Platforms
     - Artificial Intelligence
     - Infrastructure & DevOps
     - Business Automation
+    - Internet of Things
+
+  currently_working_on:
+    - Scalable Digital Products
+    - AI-Powered Applications
+    - Enterprise Integrations
+    - Government Technology
 
   philosophy: "Technology must solve real problems."
 ```
 
 ---
 
-## ⚡ Tech Stack
+## 🛠️ Technology Stack
 
 ### Backend & Frameworks
 
@@ -55,9 +64,10 @@ developer:
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![REST API](https://img.shields.io/badge/REST_API-0284C7?style=for-the-badge&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-0284C7?style=for-the-badge)
+![Composer](https://img.shields.io/badge/Composer-885630?style=for-the-badge&logo=composer&logoColor=white)
 
-### Frontend & Interface
+### Frontend & UI
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -81,39 +91,50 @@ developer:
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![Apache](https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white)
 ![Traefik](https://img.shields.io/badge/Traefik-24A1C1?style=for-the-badge&logo=traefikproxy&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Zabbix](https://img.shields.io/badge/Zabbix-D40000?style=for-the-badge)
 
-### AI, Automation & Integrations
+### Artificial Intelligence & Automation
 
 ![OpenAI](https://img.shields.io/badge/OpenAI-111827?style=for-the-badge&logo=openai&logoColor=white)
 ![Anthropic](https://img.shields.io/badge/Anthropic-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama-111827?style=for-the-badge&logo=ollama&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![LLM](https://img.shields.io/badge/Large_Language_Models-7C3AED?style=for-the-badge)
+![AI Agents](https://img.shields.io/badge/AI_Agents-0284C7?style=for-the-badge)
+
+### Messaging, Integrations & IoT
+
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
 ![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white)
 ![WhatsApp](https://img.shields.io/badge/WhatsApp_API-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)
+![Evolution API](https://img.shields.io/badge/Evolution_API-059669?style=for-the-badge)
+![Webhooks](https://img.shields.io/badge/Webhooks-0284C7?style=for-the-badge)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
 
 ---
 
-## 🧩 Áreas de atuação
+## 🧩 Core Expertise
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### Software Engineering
 
-- Arquitetura de aplicações web
+- Arquitetura de software
 - Desenvolvimento Full Stack
+- Aplicações web escaláveis
 - APIs REST e Webservices
-- Integração entre sistemas
+- Integrações entre sistemas
 - Segurança e performance
 - Processamento assíncrono
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### SaaS & Digital Products
 
@@ -121,34 +142,37 @@ developer:
 - Plataformas de gestão
 - Sistemas de assinatura
 - Integrações financeiras
-- Produtos digitais escaláveis
+- Produtos digitais
 - Sistemas administrativos
+- Soluções B2B e B2C
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### Infrastructure & DevOps
 
 - Containerização de aplicações
-- Orquestração com Docker Swarm
-- Administração de servidores Linux
-- Reverse proxy e balanceamento
-- Monitoramento de infraestrutura
-- Gerenciamento de ambientes
+- Orquestração de containers
+- Administração de servidores
+- Reverse proxy
+- Balanceamento de carga
+- Monitoramento de serviços
+- Ambientes de produção
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
 ### Artificial Intelligence & IoT
 
-- Integração de modelos de linguagem
-- Agentes de inteligência artificial
+- Integração de LLMs
+- Agentes inteligentes
 - Automação de processos
-- Chatbots inteligentes
-- Telemetria e monitoramento remoto
-- Comunicação via MQTT
+- Chatbots e atendimento
+- Telemetria
+- Monitoramento remoto
+- Comunicação MQTT
 
 </td>
 </tr>
@@ -156,86 +180,214 @@ developer:
 
 ---
 
-## 💼 Experiência profissional
+## 🏗️ Software Architecture
+
+Minha abordagem de desenvolvimento prioriza aplicações modulares, manuteníveis e preparadas para evolução.
+
+```mermaid
+flowchart TD
+    A[Web and Mobile Applications] --> B[API Gateway]
+    B --> C[Application Services]
+    C --> D[Business Logic]
+    D --> E[(Databases)]
+    C --> F[Redis Cache]
+    C --> G[Message Broker]
+    G --> H[Background Workers]
+    C --> I[AI and External Integrations]
+    H --> J[Notifications and Automation]
+    C --> K[Monitoring and Observability]
+```
+
+### Engineering Principles
+
+- Clean and maintainable code.
+- Scalable and modular architecture.
+- Security and reliability by design.
+- Automation over repetitive processes.
+- Performance and observability.
+- Continuous learning and improvement.
+- Technology focused on business value.
+
+---
+
+## 💼 Professional Experience
 
 ### Prefeitura Municipal de Santa Helena — PR
 
-**Desenvolvedor de Software**  
+**Software Developer**
+
 `Maio de 2020 — Atualmente`
 
-Atuação no desenvolvimento e manutenção de soluções tecnológicas voltadas à modernização da administração pública.
+Atuação no desenvolvimento de soluções tecnológicas voltadas à modernização e transformação digital da administração pública municipal.
 
-- Desenvolvimento de sistemas para secretarias municipais.
-- Digitalização e automação de processos administrativos.
+**Principais atividades:**
+
+- Desenvolvimento e manutenção de sistemas governamentais.
+- Criação de soluções para diferentes secretarias municipais.
 - Desenvolvimento de sistemas de gestão de Diários Oficiais.
-- Soluções de monitoramento e identificação veicular.
+- Digitalização de processos administrativos.
 - Desenvolvimento de plataformas de atendimento interno.
-- Integração de sistemas e serviços governamentais.
-- Suporte técnico e infraestrutura tecnológica.
+- Sistemas de identificação e monitoramento veicular.
+- Integração com serviços e sistemas governamentais.
+- Administração e suporte de infraestrutura tecnológica.
 
 ### Paet Services
 
-**Founder & Full Stack Developer**  
+**Founder & Full Stack Developer**
+
 `2020 — Atualmente`
 
-Empresa de tecnologia dedicada à criação de soluções digitais personalizadas para empresas e instituições.
+Empresa de tecnologia focada no desenvolvimento de soluções digitais personalizadas, inovação e automação empresarial.
+
+**Principais atividades:**
 
 - Desenvolvimento de plataformas SaaS.
-- Arquitetura e implementação de sistemas web.
-- Desenvolvimento de produtos digitais próprios.
-- Integração de inteligência artificial em processos empresariais.
-- Automação de atendimento e operações comerciais.
-- Desenvolvimento de APIs e integrações.
-- Gerenciamento de infraestrutura e ambientes de produção.
+- Arquitetura e implementação de aplicações web.
+- Criação de produtos digitais próprios.
+- Desenvolvimento de sistemas personalizados.
+- Integração de inteligência artificial.
+- Automação de processos empresariais.
+- Desenvolvimento de APIs e Webservices.
+- Integrações com plataformas de terceiros.
+- Administração de ambientes de produção.
 
 ---
 
-## 🚀 Projetos & Produtos
+## 🚀 Featured Projects
 
-| Projeto | Descrição | Segmento |
-|:--------|:----------|:---------|
-| **SecureVac** | Monitoramento inteligente de equipamentos de conservação de vacinas, telemetria e alertas automatizados. | HealthTech / IoT |
-| **Alugue Certo** | Plataforma SaaS para gestão imobiliária e administração de locações. | PropTech |
-| **PAETPAY** | Soluções de pagamentos digitais e integrações financeiras. | FinTech |
-| **NEXZAP** | Soluções de comunicação, atendimento e automação via WhatsApp. | Automation |
-| **NEXVOX** | Soluções tecnológicas voltadas à comunicação. | Telecom |
-| **NEXRADIUS** | Soluções de autenticação e gerenciamento de redes. | Infrastructure |
-| **ArtemisX** | Plataforma digital voltada ao ecossistema de afiliados. | Digital Business |
-| **SISPORTO** | Sistema de gestão e digitalização de operações portuárias. | GovTech |
-| **Finder Plate** | Solução de identificação e monitoramento veicular. | GovTech |
+Projetos profissionais, produtos próprios e iniciativas em desenvolvimento.
 
-> Projetos profissionais, produtos próprios e iniciativas em desenvolvimento, com foco na resolução de problemas reais por meio da tecnologia.
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### SecureVac
+
+![IoT](https://img.shields.io/badge/IoT-0284C7?style=flat-square)
+![HealthTech](https://img.shields.io/badge/HealthTech-059669?style=flat-square)
+
+Plataforma de monitoramento remoto de equipamentos de conservação de vacinas, com telemetria, comunicação MQTT e alertas automatizados.
+
+</td>
+<td width="50%" valign="top">
+
+### Alugue Certo
+
+![SaaS](https://img.shields.io/badge/SaaS-7C3AED?style=flat-square)
+![PropTech](https://img.shields.io/badge/PropTech-0284C7?style=flat-square)
+
+Plataforma de gestão imobiliária, administração de imóveis e locações, com arquitetura multi-tenant.
+
+[Conhecer plataforma](https://aluguecerto.com/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### PAETPAY
+
+![FinTech](https://img.shields.io/badge/FinTech-059669?style=flat-square)
+![Payments](https://img.shields.io/badge/Payments-0284C7?style=flat-square)
+
+Soluções de pagamentos digitais, integrações financeiras, PIX e automação de operações.
+
+</td>
+<td width="50%" valign="top">
+
+### NEXZAP
+
+![Automation](https://img.shields.io/badge/Automation-EA580C?style=flat-square)
+![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=flat-square)
+
+Soluções de comunicação empresarial, atendimento digital e automação de processos via WhatsApp.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### NEXVOX
+
+![Communication](https://img.shields.io/badge/Communication-0284C7?style=flat-square)
+
+Soluções tecnológicas voltadas à comunicação empresarial.
+
+</td>
+<td width="50%" valign="top">
+
+### NEXRADIUS
+
+![Infrastructure](https://img.shields.io/badge/Infrastructure-475569?style=flat-square)
+![Networking](https://img.shields.io/badge/Networking-0284C7?style=flat-square)
+
+Soluções de autenticação, infraestrutura e gerenciamento de redes.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ArtemisX
+
+![Digital Business](https://img.shields.io/badge/Digital_Business-7C3AED?style=flat-square)
+
+Plataforma digital voltada ao ecossistema de afiliados, produtos e integrações comerciais.
+
+</td>
+<td width="50%" valign="top">
+
+### SISPORTO
+
+![GovTech](https://img.shields.io/badge/GovTech-0284C7?style=flat-square)
+
+Sistema voltado à gestão e digitalização de operações portuárias.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Finder Plate
+
+![GovTech](https://img.shields.io/badge/GovTech-0284C7?style=flat-square)
+
+Solução de identificação e monitoramento veicular.
+
+</td>
+<td width="50%" valign="top">
+
+### Receitinhas da Vovó
+
+![AI](https://img.shields.io/badge/Artificial_Intelligence-7C3AED?style=flat-square)
+![Automation](https://img.shields.io/badge/Automation-EA580C?style=flat-square)
+
+Plataforma de conteúdo culinário com integração de inteligência artificial e automação editorial.
+
+[Conhecer plataforma](https://receitinhasdavovo.com.br/)
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🎓 Formação acadêmica
+## 🎓 Education & Certifications
 
-**Tecnólogo em Sistemas**  
-Universidade Tecnológica Federal do Paraná — UTFPR  
-`2018 — 2024`
+### Formação acadêmica
 
-**Técnico em Informática**  
-Instituto Universal Brasileiro  
-`2017 — 2019`
+| Formação | Instituição | Período |
+|:---|:---|:---|
+| Tecnólogo em Sistemas | UTFPR — Toledo | 2018–2024 |
+| Técnico em Informática | Instituto Universal Brasileiro | 2017–2019 |
 
 ### Formação complementar
 
-- **Laravel — Método Malt** | Beer and Code
-- **Desenvolvimento Full Stack Web** | B7Web
-- **Desenvolvimento Full Stack Web** | Udemy
-
----
-
-## 🏗️ Engineering Principles
-
-```text
-01. Build for scalability.
-02. Keep architecture clean and maintainable.
-03. Automate repetitive processes.
-04. Prioritize security and reliability.
-05. Deliver real business value.
-06. Keep learning. Keep building.
-```
+| Curso | Instituição | Período |
+|:---|:---|:---|
+| Laravel — Método Malt | Beer and Code | 2023–2024 |
+| Desenvolvimento Full Stack Web | B7Web | 2020–2021 |
+| Desenvolvimento Full Stack Web | Udemy | 2018–2019 |
 
 ---
 
@@ -243,11 +395,23 @@ Instituto Universal Brasileiro
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=IsPaet&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9&include_all_commits=true&count_private=true" />
+<a href="https://github.com/nandopaetzold">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=nandopaetzold&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=C9D1D9&include_all_commits=true" alt="GitHub Statistics" />
+</a>
 
-<img width="49%" src="https://streak-stats.demolab.com?user=IsPaet&theme=github-dark-blue&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" />
+<a href="https://github.com/nandopaetzold">
+  <img width="49%" src="https://streak-stats.demolab.com?user=nandopaetzold&theme=github-dark-blue&hide_border=true&background=0D1117&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
+</a>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IsPaet&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&langs_count=8" />
+</div>
+
+### Most Used Languages
+
+<div align="center">
+
+<a href="https://github.com/nandopaetzold?tab=repositories">
+  <img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nandopaetzold&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&langs_count=8" alt="Most Used Languages" />
+</a>
 
 </div>
 
@@ -255,31 +419,50 @@ Instituto Universal Brasileiro
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=IsPaet&bg_color=0D1117&color=38BDF8&line=38BDF8&point=FFFFFF&area=true&hide_border=true" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nandopaetzold&bg_color=0D1117&color=38BDF8&line=38BDF8&point=FFFFFF&area=true&hide_border=true" alt="Contribution Activity Graph" />
 
 </div>
 
 ---
 
-## 🌐 Connect with me
+## 🔭 Current Focus
+
+```text
+[01]  Scalable SaaS Platforms
+[02]  Artificial Intelligence & AI Agents
+[03]  Enterprise Software Architecture
+[04]  Business Process Automation
+[05]  Government Digital Transformation
+[06]  IoT & Real-Time Monitoring
+[07]  Infrastructure & Cloud Solutions
+```
+
+---
+
+## 🌐 Connect with Me
 
 <div align="center">
 
-[![Website](https://img.shields.io/badge/Paet_Services-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://paetservices.com/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/IsPaet)
+**Let's build something meaningful together.**
 
 <br>
 
-**Open to collaborations, partnerships and new challenges.**
+[![Paet Services](https://img.shields.io/badge/Paet_Services-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white)](https://paetservices.com/)
+[![GitHub](https://img.shields.io/badge/nandopaetzold-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nandopaetzold)
+[![Repositories](https://img.shields.io/badge/My_Repositories-0369A1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nandopaetzold?tab=repositories)
 
 <br>
 
-*Engineering solutions. Building products. Creating impact.*
+Open to collaborations, partnerships and new technological challenges.
 
 <br>
 
-![Profile Views](https://komarev.com/ghpvc/?username=IsPaet&color=0284c7&style=flat-square&label=PROFILE+VIEWS)
+### Engineering solutions. Building products. Creating impact.
+
+<br>
+
+**© Fernando Paetzold | Paet Services**
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0284C7&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0369A1,100:38BDF8&height=120&section=footer" alt="Footer" />
